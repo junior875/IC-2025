@@ -1,0 +1,772 @@
+{
+  "timestamp": "2025-08-22T17:33:46.569Z",
+  "algorithm": "Numeric Integration",
+  "environment": {
+    "platform": "Node.js",
+    "specs": {
+      "version": "v20.19.0",
+      "platform": "win32",
+      "arch": "x64",
+      "cpus": [
+        {
+          "model": "Intel(R) Core(TM) i7-7700HQ CPU @ 2.80GHz",
+          "speed": 2808,
+          "times": {
+            "user": 6607359,
+            "nice": 0,
+            "sys": 3995843,
+            "idle": 54984937,
+            "irq": 1100468
+          }
+        },
+        {
+          "model": "Intel(R) Core(TM) i7-7700HQ CPU @ 2.80GHz",
+          "speed": 2808,
+          "times": {
+            "user": 4373062,
+            "nice": 0,
+            "sys": 1692359,
+            "idle": 59522484,
+            "irq": 156718
+          }
+        },
+        {
+          "model": "Intel(R) Core(TM) i7-7700HQ CPU @ 2.80GHz",
+          "speed": 2808,
+          "times": {
+            "user": 6363500,
+            "nice": 0,
+            "sys": 2157546,
+            "idle": 57066859,
+            "irq": 37250
+          }
+        },
+        {
+          "model": "Intel(R) Core(TM) i7-7700HQ CPU @ 2.80GHz",
+          "speed": 2808,
+          "times": {
+            "user": 4779875,
+            "nice": 0,
+            "sys": 1273234,
+            "idle": 59534796,
+            "irq": 21156
+          }
+        },
+        {
+          "model": "Intel(R) Core(TM) i7-7700HQ CPU @ 2.80GHz",
+          "speed": 2808,
+          "times": {
+            "user": 5980500,
+            "nice": 0,
+            "sys": 1920500,
+            "idle": 57686906,
+            "irq": 34015
+          }
+        },
+        {
+          "model": "Intel(R) Core(TM) i7-7700HQ CPU @ 2.80GHz",
+          "speed": 2808,
+          "times": {
+            "user": 4593390,
+            "nice": 0,
+            "sys": 1449578,
+            "idle": 59544937,
+            "irq": 22031
+          }
+        },
+        {
+          "model": "Intel(R) Core(TM) i7-7700HQ CPU @ 2.80GHz",
+          "speed": 2808,
+          "times": {
+            "user": 6023031,
+            "nice": 0,
+            "sys": 1812156,
+            "idle": 57752703,
+            "irq": 27453
+          }
+        },
+        {
+          "model": "Intel(R) Core(TM) i7-7700HQ CPU @ 2.80GHz",
+          "speed": 2808,
+          "times": {
+            "user": 4995062,
+            "nice": 0,
+            "sys": 1575968,
+            "idle": 59016859,
+            "irq": 23328
+          }
+        }
+      ],
+      "totalMemory": 34239422464,
+      "freeMemory": 17686077440
+    }
+  },
+  "results": [
+    {
+      "algorithm": "Numeric Integration",
+      "type": "math",
+      "size": "small",
+      "wasmTimes": [
+        2.0094999999855645,
+        0.3329999999841675,
+        0.266700000007404,
+        0.2644999999902211,
+        0.5722999999998137,
+        0.18910000001778826,
+        0.165099999983795,
+        0.260999999998603,
+        0.08530000000610016,
+        0.09549999999580905
+      ],
+      "jsTimes": [
+        5.280899999983376,
+        1.5957000000053085,
+        1.1107999999949243,
+        0.6497000000090338,
+        0.1842999999935273,
+        0.1555999999982305,
+        0.13159999999334104,
+        0.09020000000600703,
+        0.20780000000377186,
+        0.1309999999939464
+      ],
+      "wasmMemory": [
+        {
+          "heapUsed": 2080,
+          "heapTotal": 0,
+          "external": 0,
+          "rss": 77824
+        },
+        {
+          "heapUsed": 1480,
+          "heapTotal": 0,
+          "external": 0,
+          "rss": 69632
+        },
+        {
+          "heapUsed": 1480,
+          "heapTotal": 0,
+          "external": 0,
+          "rss": -229376
+        },
+        {
+          "heapUsed": 1480,
+          "heapTotal": 0,
+          "external": 0,
+          "rss": 8192
+        },
+        {
+          "heapUsed": 1552,
+          "heapTotal": 0,
+          "external": 0,
+          "rss": -356352
+        },
+        {
+          "heapUsed": 1480,
+          "heapTotal": 0,
+          "external": 0,
+          "rss": 0
+        },
+        {
+          "heapUsed": 1528,
+          "heapTotal": 0,
+          "external": 0,
+          "rss": 0
+        },
+        {
+          "heapUsed": 1376,
+          "heapTotal": 0,
+          "external": 0,
+          "rss": 0
+        },
+        {
+          "heapUsed": 1376,
+          "heapTotal": 0,
+          "external": 0,
+          "rss": 0
+        },
+        {
+          "heapUsed": 1376,
+          "heapTotal": 0,
+          "external": 0,
+          "rss": 0
+        }
+      ],
+      "jsMemory": [
+        {
+          "heapUsed": 1998752,
+          "heapTotal": 0,
+          "external": 0,
+          "rss": 61440
+        },
+        {
+          "heapUsed": 801040,
+          "heapTotal": 0,
+          "external": 0,
+          "rss": 192512
+        },
+        {
+          "heapUsed": 401176,
+          "heapTotal": 0,
+          "external": 0,
+          "rss": -163840
+        },
+        {
+          "heapUsed": 401072,
+          "heapTotal": 0,
+          "external": 0,
+          "rss": 20480
+        },
+        {
+          "heapUsed": 960,
+          "heapTotal": 0,
+          "external": 0,
+          "rss": 0
+        },
+        {
+          "heapUsed": 960,
+          "heapTotal": 0,
+          "external": 0,
+          "rss": 0
+        },
+        {
+          "heapUsed": 960,
+          "heapTotal": 0,
+          "external": 0,
+          "rss": 0
+        },
+        {
+          "heapUsed": 960,
+          "heapTotal": 0,
+          "external": 0,
+          "rss": 0
+        },
+        {
+          "heapUsed": 103184,
+          "heapTotal": 0,
+          "external": 0,
+          "rss": 4096
+        },
+        {
+          "heapUsed": 960,
+          "heapTotal": 0,
+          "external": 0,
+          "rss": 0
+        }
+      ],
+      "validationResults": {
+        "success": true,
+        "discrepancies": []
+      },
+      "wasmStats": {
+        "min": 0.08530000000610016,
+        "max": 2.0094999999855645,
+        "mean": 0.42419999999692665,
+        "median": 0.2644999999902211,
+        "stdDev": 0.5445799702483525,
+        "p95": 2.0094999999855645,
+        "p99": 2.0094999999855645
+      },
+      "jsStats": {
+        "min": 0.09020000000600703,
+        "max": 5.280899999983376,
+        "mean": 0.9537599999981466,
+        "median": 0.20780000000377186,
+        "stdDev": 1.5211029861213723,
+        "p95": 5.280899999983376,
+        "p99": 5.280899999983376
+      },
+      "wasmMemoryStats": {
+        "min": 1376,
+        "max": 2080,
+        "mean": 1520.8,
+        "median": 1480,
+        "stdDev": 195.77783327026583,
+        "p95": 2080,
+        "p99": 2080
+      },
+      "jsMemoryStats": {
+        "min": 960,
+        "max": 1998752,
+        "mean": 371002.4,
+        "median": 103184,
+        "stdDev": 599391.3003257888,
+        "p95": 1998752,
+        "p99": 1998752
+      },
+      "speedup": 2.2483734087813687,
+      "memoryDetails": {
+        "wasm": {
+          "heapUsed": {
+            "min": 0.001312255859375,
+            "max": 0.001983642578125,
+            "mean": 0.001450347900390625,
+            "median": 0.00141143798828125
+          },
+          "external": {
+            "min": 0,
+            "max": 0,
+            "mean": 0
+          }
+        },
+        "js": {
+          "heapUsed": {
+            "min": 0.00091552734375,
+            "max": 1.906158447265625,
+            "mean": 0.35381546020507815,
+            "median": 0.0984039306640625
+          },
+          "external": {
+            "min": 0,
+            "max": 0,
+            "mean": 0
+          }
+        }
+      }
+    },
+    {
+      "algorithm": "Numeric Integration",
+      "type": "math",
+      "size": "medium",
+      "wasmTimes": [
+        0.6830000000190921,
+        0.7802000000083353,
+        0.7752999999793246,
+        0.5443999999843072,
+        0.5358999999880325,
+        0.7087000000174157,
+        0.5837999999930616,
+        0.7175999999744818,
+        0.5420999999914784,
+        0.8141999999934342
+      ],
+      "jsTimes": [
+        1.0340000000142027,
+        0.6103000000002794,
+        0.5227000000013504,
+        0.8458999999857042,
+        0.5162000000127591,
+        0.6224999999976717,
+        0.5298999999940861,
+        0.7869000000064261,
+        0.701600000000326,
+        0.8315000000002328
+      ],
+      "wasmMemory": [
+        {
+          "heapUsed": 1776,
+          "heapTotal": 0,
+          "external": 0,
+          "rss": 0
+        },
+        {
+          "heapUsed": 1376,
+          "heapTotal": 0,
+          "external": 0,
+          "rss": 0
+        },
+        {
+          "heapUsed": 1376,
+          "heapTotal": 0,
+          "external": 0,
+          "rss": 0
+        },
+        {
+          "heapUsed": 1376,
+          "heapTotal": 0,
+          "external": 0,
+          "rss": 0
+        },
+        {
+          "heapUsed": 1376,
+          "heapTotal": 0,
+          "external": 0,
+          "rss": 0
+        },
+        {
+          "heapUsed": 1376,
+          "heapTotal": 0,
+          "external": 0,
+          "rss": 0
+        },
+        {
+          "heapUsed": 1376,
+          "heapTotal": 0,
+          "external": 0,
+          "rss": 0
+        },
+        {
+          "heapUsed": 1376,
+          "heapTotal": 0,
+          "external": 0,
+          "rss": 0
+        },
+        {
+          "heapUsed": 1376,
+          "heapTotal": 0,
+          "external": 0,
+          "rss": 0
+        },
+        {
+          "heapUsed": 1376,
+          "heapTotal": 0,
+          "external": 0,
+          "rss": 0
+        }
+      ],
+      "jsMemory": [
+        {
+          "heapUsed": 1072,
+          "heapTotal": 0,
+          "external": 0,
+          "rss": 4096
+        },
+        {
+          "heapUsed": 928,
+          "heapTotal": 0,
+          "external": 0,
+          "rss": 0
+        },
+        {
+          "heapUsed": 928,
+          "heapTotal": 0,
+          "external": 0,
+          "rss": 0
+        },
+        {
+          "heapUsed": 928,
+          "heapTotal": 0,
+          "external": 0,
+          "rss": 0
+        },
+        {
+          "heapUsed": 928,
+          "heapTotal": 0,
+          "external": 0,
+          "rss": 0
+        },
+        {
+          "heapUsed": 928,
+          "heapTotal": 0,
+          "external": 0,
+          "rss": 0
+        },
+        {
+          "heapUsed": 928,
+          "heapTotal": 0,
+          "external": 0,
+          "rss": 0
+        },
+        {
+          "heapUsed": 928,
+          "heapTotal": 0,
+          "external": 0,
+          "rss": 0
+        },
+        {
+          "heapUsed": 928,
+          "heapTotal": 0,
+          "external": 0,
+          "rss": 0
+        },
+        {
+          "heapUsed": 928,
+          "heapTotal": 0,
+          "external": 0,
+          "rss": 0
+        }
+      ],
+      "validationResults": {
+        "success": true,
+        "discrepancies": []
+      },
+      "wasmStats": {
+        "min": 0.5358999999880325,
+        "max": 0.8141999999934342,
+        "mean": 0.6685199999948963,
+        "median": 0.7087000000174157,
+        "stdDev": 0.10270508069486192,
+        "p95": 0.8141999999934342,
+        "p99": 0.8141999999934342
+      },
+      "jsStats": {
+        "min": 0.5162000000127591,
+        "max": 1.0340000000142027,
+        "mean": 0.7001500000013039,
+        "median": 0.701600000000326,
+        "stdDev": 0.1630622841136615,
+        "p95": 1.0340000000142027,
+        "p99": 1.0340000000142027
+      },
+      "wasmMemoryStats": {
+        "min": 1376,
+        "max": 1776,
+        "mean": 1416,
+        "median": 1376,
+        "stdDev": 120,
+        "p95": 1776,
+        "p99": 1776
+      },
+      "jsMemoryStats": {
+        "min": 928,
+        "max": 1072,
+        "mean": 942.4,
+        "median": 928,
+        "stdDev": 43.20000000000001,
+        "p95": 1072,
+        "p99": 1072
+      },
+      "speedup": 1.0473134685673564,
+      "memoryDetails": {
+        "wasm": {
+          "heapUsed": {
+            "min": 0.001312255859375,
+            "max": 0.0016937255859375,
+            "mean": 0.00135040283203125,
+            "median": 0.001312255859375
+          },
+          "external": {
+            "min": 0,
+            "max": 0,
+            "mean": 0
+          }
+        },
+        "js": {
+          "heapUsed": {
+            "min": 0.000885009765625,
+            "max": 0.0010223388671875,
+            "mean": 0.00089874267578125,
+            "median": 0.000885009765625
+          },
+          "external": {
+            "min": 0,
+            "max": 0,
+            "mean": 0
+          }
+        }
+      }
+    },
+    {
+      "algorithm": "Numeric Integration",
+      "type": "math",
+      "size": "large",
+      "wasmTimes": [
+        6.06170000002021,
+        4.827900000003865,
+        4.112599999993108,
+        4.4016000000119675,
+        4.936900000000605,
+        4.032399999996414,
+        4.122999999992317,
+        4.5853000000061,
+        4.730500000005122,
+        4.515299999999115
+      ],
+      "jsTimes": [
+        5.339000000007218,
+        4.466599999985192,
+        5.114100000006147,
+        4.437899999989895,
+        5.778900000004796,
+        4.623599999991711,
+        4.665500000002794,
+        4.849400000006426,
+        5.9359999999869615,
+        4.540600000007544
+      ],
+      "wasmMemory": [
+        {
+          "heapUsed": 1776,
+          "heapTotal": 0,
+          "external": 0,
+          "rss": 4096
+        },
+        {
+          "heapUsed": 1376,
+          "heapTotal": 0,
+          "external": 0,
+          "rss": 0
+        },
+        {
+          "heapUsed": 1376,
+          "heapTotal": 0,
+          "external": 0,
+          "rss": 0
+        },
+        {
+          "heapUsed": 1376,
+          "heapTotal": 0,
+          "external": 0,
+          "rss": 0
+        },
+        {
+          "heapUsed": 1376,
+          "heapTotal": 0,
+          "external": 0,
+          "rss": 0
+        },
+        {
+          "heapUsed": 1376,
+          "heapTotal": 0,
+          "external": 0,
+          "rss": 0
+        },
+        {
+          "heapUsed": 1376,
+          "heapTotal": 0,
+          "external": 0,
+          "rss": 0
+        },
+        {
+          "heapUsed": 1376,
+          "heapTotal": 0,
+          "external": 0,
+          "rss": 0
+        },
+        {
+          "heapUsed": 1376,
+          "heapTotal": 0,
+          "external": 0,
+          "rss": 0
+        },
+        {
+          "heapUsed": 1376,
+          "heapTotal": 0,
+          "external": 0,
+          "rss": 0
+        }
+      ],
+      "jsMemory": [
+        {
+          "heapUsed": 928,
+          "heapTotal": 0,
+          "external": 0,
+          "rss": 0
+        },
+        {
+          "heapUsed": 928,
+          "heapTotal": 0,
+          "external": 0,
+          "rss": 0
+        },
+        {
+          "heapUsed": 928,
+          "heapTotal": 0,
+          "external": 0,
+          "rss": 0
+        },
+        {
+          "heapUsed": 928,
+          "heapTotal": 0,
+          "external": 0,
+          "rss": 0
+        },
+        {
+          "heapUsed": 928,
+          "heapTotal": 0,
+          "external": 0,
+          "rss": 0
+        },
+        {
+          "heapUsed": 928,
+          "heapTotal": 0,
+          "external": 0,
+          "rss": 0
+        },
+        {
+          "heapUsed": 928,
+          "heapTotal": 0,
+          "external": 0,
+          "rss": 0
+        },
+        {
+          "heapUsed": 928,
+          "heapTotal": 0,
+          "external": 0,
+          "rss": 0
+        },
+        {
+          "heapUsed": 928,
+          "heapTotal": 0,
+          "external": 0,
+          "rss": 0
+        },
+        {
+          "heapUsed": 928,
+          "heapTotal": 0,
+          "external": 0,
+          "rss": 0
+        }
+      ],
+      "validationResults": {
+        "success": true,
+        "discrepancies": []
+      },
+      "wasmStats": {
+        "min": 4.032399999996414,
+        "max": 6.06170000002021,
+        "mean": 4.632720000002882,
+        "median": 4.5853000000061,
+        "stdDev": 0.5605659137045386,
+        "p95": 6.06170000002021,
+        "p99": 6.06170000002021
+      },
+      "jsStats": {
+        "min": 4.437899999989895,
+        "max": 5.9359999999869615,
+        "mean": 4.975159999998868,
+        "median": 4.849400000006426,
+        "stdDev": 0.5188755789215233,
+        "p95": 5.9359999999869615,
+        "p99": 5.9359999999869615
+      },
+      "wasmMemoryStats": {
+        "min": 1376,
+        "max": 1776,
+        "mean": 1416,
+        "median": 1376,
+        "stdDev": 120,
+        "p95": 1776,
+        "p99": 1776
+      },
+      "jsMemoryStats": {
+        "min": 928,
+        "max": 928,
+        "mean": 928,
+        "median": 928,
+        "stdDev": 0,
+        "p95": 928,
+        "p99": 928
+      },
+      "speedup": 1.073917698457013,
+      "memoryDetails": {
+        "wasm": {
+          "heapUsed": {
+            "min": 0.001312255859375,
+            "max": 0.0016937255859375,
+            "mean": 0.00135040283203125,
+            "median": 0.001312255859375
+          },
+          "external": {
+            "min": 0,
+            "max": 0,
+            "mean": 0
+          }
+        },
+        "js": {
+          "heapUsed": {
+            "min": 0.000885009765625,
+            "max": 0.000885009765625,
+            "mean": 0.000885009765625,
+            "median": 0.000885009765625
+          },
+          "external": {
+            "min": 0,
+            "max": 0,
+            "mean": 0
+          }
+        }
+      }
+    }
+  ]
+}
